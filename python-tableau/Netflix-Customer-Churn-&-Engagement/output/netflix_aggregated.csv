@@ -1,0 +1,39 @@
+segment,churn_rate_pct,total,dimension
+Basic,61.83,1661,tier
+Premium,43.71,1693,tier
+Standard,45.44,1646,tier
+Africa,48.32,803,region
+Asia,50.65,841,region
+Europe,51.67,867,region
+North America,49.47,851,region
+Oceania,50.07,765,region
+South America,51.43,873,region
+Credit Card,43.58,973,payment
+Crypto,59.7,995,payment
+Debit Card,43.69,1030,payment
+Gift Card,57.79,976,payment
+PayPal,47.08,1026,payment
+Desktop,49.21,949,device
+Laptop,51.79,1006,device
+Mobile,50.5,1004,device
+TV,49.95,993,device
+Tablet,50,1048,device
+,3.7,81,inactivity
+0-10d,18.28,826,inactivity
+11-20d,26.71,775,inactivity
+21-30d,35.34,849,inactivity
+31-40d,72.51,822,inactivity
+41-50d,78.05,843,inactivity
+51-60d,74.63,804,inactivity
+1,58.64,972,profiles
+2,57.44,1001,profiles
+3,57.85,994,profiles
+4,37.54,999,profiles
+5,40.62,1034,profiles
+Action,52.37,697,genre
+Comedy,49.93,685,genre
+Documentary,50.75,729,genre
+Drama,52.26,731,genre
+Horror,51.47,713,genre
+Romance,48.28,725,genre
+Sci-Fi,47.08,720,genre
