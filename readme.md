@@ -6,27 +6,8 @@ This repository contains end-to-end data analytics projects covering data cleani
 
 ```text
 data-analytics-portfolio/
-|-- excel-python/
-|   `-- Indian Retail Sales/
-|       `-- retail_sales_dataset.csv
-|-- excel-sql-python-powerpoint/
-|   `-- project-01/
-|-- excel-tableau/
-|   `-- project-01/
-|-- python-tableau/
-|   `-- Netflix-Customer-Churn-&-Engagement/
-|       |-- data/
-|       |   |-- Raw.txt
-|       |   `-- netflix_clean.csv
-|       |-- Notebooks/
-|       |   |-- 01-netflix-engagement-analysis.ipynb
-|       |   `-- 02-netflix-sql-business-analysis.ipynb
-|       |-- output/
-|       |   |-- netflix_aggregated.csv
-|       |   `-- netflix_churned_&_Engagement_Dashboard.twb
-|       `-- readme.md
-`-- sql-tableau/
-    `-- project-01/
+- Netflix-Churn-prediction/
+- Indian Retail Sales/
 ```
 
 ## Projects
