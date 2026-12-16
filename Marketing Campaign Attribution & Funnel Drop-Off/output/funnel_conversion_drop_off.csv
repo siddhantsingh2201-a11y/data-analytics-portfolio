@@ -1,0 +1,6 @@
+stage_order,stage_name,sessions,prev_stage_sessions,step_conversion_pct,step_dropoff_pct,pct_of_total_sessions
+1,1. Visited Website,120000,,,,100.0
+2,2. Viewed Product,77870,120000.0,64.89,35.11,64.89
+3,3. Added to Cart,27156,77870.0,34.87,65.13,22.63
+4,4. Checkout Started,16234,27156.0,59.78,40.22,13.53
+5,5. Purchase Completed,8181,16234.0,50.39,49.61,6.82
