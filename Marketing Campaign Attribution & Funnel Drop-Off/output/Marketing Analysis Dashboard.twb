@@ -699,8 +699,8 @@
           </layout-options>
           <size maxheight='850' minheight='850' sizing-mode='vscroll' />
           <zones>
-            <zone h='100000' id='17' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='98000' id='16' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+            <zone h='100000' id='19' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='18' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
                 <zone h='6250' id='11' type-v2='title' w='98400' x='800' y='1000'>
                   <zone-style>
                     <format attr='border-color' value='#444444' />
@@ -859,7 +859,7 @@
         <viewpoint name='Funnel&amp;Drop-Off' />
         <viewpoint name='KPI Summary' />
       </viewpoints>
-      <active id='8' />
+      <active id='-1' />
       <simple-id uuid='{3B734753-A8C6-452C-9B48-228DF6D77205}' />
     </window>
   </windows>
